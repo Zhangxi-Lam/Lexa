@@ -1,0 +1,1304 @@
+[
+  {
+    "word": "abandon",
+    "phoneticUS": "/əˈbændən/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To leave a place, thing, or person completely, often because it is no longer possible or safe to stay.",
+        "exampleSentence": "The crew had to abandon the ship before the storm struck.",
+        "chineseMeaning": "遗弃；抛弃；撤离"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To give up a plan, activity, or belief before finishing it.",
+        "exampleSentence": "They decided to abandon the outdated design and start fresh.",
+        "chineseMeaning": "放弃；中止"
+      },
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "Complete lack of inhibition or restraint.",
+        "exampleSentence": "She danced with wild abandon after passing the exam.",
+        "chineseMeaning": "放任；无拘无束"
+      }
+    ],
+    "derivatives": [
+      { "word": "abandoned", "partOfSpeech": "adj." },
+      { "word": "abandonment", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["desert", "forsake", "relinquish", "discard"],
+    "antonyms": ["keep", "retain", "pursue", "maintain"],
+    "phrases": [
+      {
+        "text": "abandon hope",
+        "englishMeaning": "To stop believing that something good can happen.",
+        "exampleSentence": "Rescue teams refused to abandon hope during the search.",
+        "chineseMeaning": "放弃希望"
+      },
+      {
+        "text": "with reckless abandon",
+        "englishMeaning": "In a completely carefree or careless manner without worrying about consequences.",
+        "exampleSentence": "He spent his first bonus with reckless abandon.",
+        "chineseMeaning": "肆无忌惮地；尽情地"
+      }
+    ]
+  },
+  {
+    "word": "achieve",
+    "phoneticUS": "/əˈtʃiːv/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To successfully reach a desired goal, status, or result through effort, skill, or courage.",
+        "exampleSentence": "With steady practice, she managed to achieve fluency in English.",
+        "chineseMeaning": "实现；达到；取得"
+      }
+    ],
+    "derivatives": [
+      { "word": "achievement", "partOfSpeech": "n." },
+      { "word": "achievable", "partOfSpeech": "adj." },
+      { "word": "achiever", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["accomplish", "attain", "reach", "fulfill"],
+    "antonyms": ["fail", "abandon", "miss"],
+    "phrases": [
+      {
+        "text": "achieve a balance",
+        "englishMeaning": "To find a fair and sustainable mix between competing needs.",
+        "exampleSentence": "It takes discipline to achieve a balance between work and rest.",
+        "chineseMeaning": "达成平衡"
+      },
+      {
+        "text": "achieve a breakthrough",
+        "englishMeaning": "To make a sudden, significant advance after a period of difficulty.",
+        "exampleSentence": "The researchers finally achieved a breakthrough in battery life.",
+        "chineseMeaning": "取得突破"
+      }
+    ]
+  },
+  {
+    "word": "achievement",
+    "phoneticUS": "/əˈtʃiːvmənt/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "Something important or impressive accomplished successfully by effort and skill.",
+        "exampleSentence": "Shipping the first version on schedule was a real achievement.",
+        "chineseMeaning": "成就；成绩"
+      }
+    ],
+    "derivatives": [
+      { "word": "achieve", "partOfSpeech": "v." },
+      { "word": "achievable", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["accomplishment", "success", "milestone", "triumph"],
+    "antonyms": ["failure", "defeat", "setback"],
+    "phrases": [
+      {
+        "text": "sense of achievement",
+        "englishMeaning": "A feeling of pride after finishing something challenging.",
+        "exampleSentence": "Finishing the marathon gave him a deep sense of achievement.",
+        "chineseMeaning": "成就感"
+      }
+    ]
+  },
+  {
+    "word": "ambiguous",
+    "phoneticUS": "/æmˈbɪɡjuəs/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Open to more than one interpretation; not having one clear meaning.",
+        "exampleSentence": "The contract wording was ambiguous and caused unnecessary delays.",
+        "chineseMeaning": "模棱两可的；含糊不清的"
+      }
+    ],
+    "derivatives": [
+      { "word": "ambiguity", "partOfSpeech": "n." },
+      { "word": "ambiguously", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["vague", "unclear", "equivocal", "obscure"],
+    "antonyms": ["clear", "explicit", "precise", "unambiguous"],
+    "phrases": [
+      {
+        "text": "ambiguous phrasing",
+        "englishMeaning": "A choice of words that can be understood in different ways.",
+        "exampleSentence": "Avoid ambiguous phrasing when writing user error messages.",
+        "chineseMeaning": "含糊的措辞"
+      }
+    ]
+  },
+  {
+    "word": "analyze",
+    "phoneticUS": "/ˈænəlaɪz/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To examine something methodically and in detail in order to explain or interpret it.",
+        "exampleSentence": "Let's analyze the survey responses before changing the roadmap.",
+        "chineseMeaning": "分析；解析"
+      }
+    ],
+    "derivatives": [
+      { "word": "analysis", "partOfSpeech": "n." },
+      { "word": "analytical", "partOfSpeech": "adj." },
+      { "word": "analyst", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["examine", "inspect", "evaluate", "dissect"],
+    "antonyms": ["ignore", "overlook", "synthesize"],
+    "phrases": [
+      {
+        "text": "analyze data",
+        "englishMeaning": "To inspect and model collected information to uncover patterns.",
+        "exampleSentence": "The team spends Monday mornings analyzing usage data.",
+        "chineseMeaning": "分析数据"
+      }
+    ]
+  },
+  {
+    "word": "analysis",
+    "phoneticUS": "/əˈnæləsɪs/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "A detailed examination of the elements or structure of something.",
+        "exampleSentence": "Her analysis revealed why the onboarding flow lost new users.",
+        "chineseMeaning": "分析；分析结果"
+      }
+    ],
+    "derivatives": [
+      { "word": "analyze", "partOfSpeech": "v." },
+      { "word": "analytical", "partOfSpeech": "adj." },
+      { "word": "analyst", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["examination", "assessment", "breakdown", "study"],
+    "antonyms": ["guesswork", "synthesis"],
+    "phrases": [
+      {
+        "text": "in the final analysis",
+        "englishMeaning": "After considering all the important facts.",
+        "exampleSentence": "In the final analysis, clarity matters more than cleverness.",
+        "chineseMeaning": "归根结底"
+      },
+      {
+        "text": "analysis paralysis",
+        "englishMeaning": "A state of overthinking a decision until no action is taken.",
+        "exampleSentence": "Keep prototypes small to avoid analysis paralysis.",
+        "chineseMeaning": "过度分析导致的瘫痪"
+      }
+    ]
+  },
+  {
+    "word": "articulate",
+    "phoneticUS": "/ɑːrˈtɪkjələt/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Having or showing the ability to speak fluently and coherently.",
+        "exampleSentence": "She gave an articulate summary of the complex proposal.",
+        "chineseMeaning": "表达清晰的；善于表达的"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To express an idea or feeling clearly and effectively.",
+        "exampleSentence": "It can be hard to articulate why a design feels calm and effortless.",
+        "chineseMeaning": "清楚地表达；阐明"
+      }
+    ],
+    "derivatives": [
+      { "word": "articulation", "partOfSpeech": "n." },
+      { "word": "articulately", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["eloquent", "clear", "expressive", "coherent"],
+    "antonyms": ["inarticulate", "unclear", "vague", "mumbling"],
+    "phrases": [
+      {
+        "text": "articulate a vision",
+        "englishMeaning": "To describe a clear picture of a future goal so others understand it.",
+        "exampleSentence": "Great founders know how to articulate a vision simply.",
+        "chineseMeaning": "清晰阐述愿景"
+      }
+    ]
+  },
+  {
+    "word": "benevolent",
+    "phoneticUS": "/bəˈnevələnt/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Well-meaning, kind, and genuinely inclined to help others.",
+        "exampleSentence": "The benevolent mentor checked in on every newcomer each week.",
+        "chineseMeaning": "仁慈的；善意的"
+      }
+    ],
+    "derivatives": [
+      { "word": "benevolence", "partOfSpeech": "n." },
+      { "word": "benevolently", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["kind", "compassionate", "generous", "charitable"],
+    "antonyms": ["malevolent", "cruel", "hostile", "selfish"],
+    "phrases": [
+      {
+        "text": "benevolent smile",
+        "englishMeaning": "A warm, kindly smile showing goodwill.",
+        "exampleSentence": "He greeted the nervous speaker with a benevolent smile.",
+        "chineseMeaning": "慈祥的微笑；善意的微笑"
+      }
+    ]
+  },
+  {
+    "word": "candid",
+    "phoneticUS": "/ˈkændɪd/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Truthful and straightforward; willing to speak frankly without disguising one's views.",
+        "exampleSentence": "I appreciate your candid feedback on the draft.",
+        "chineseMeaning": "坦率的；直率的"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Of a photograph, taken informally without the subject posing.",
+        "exampleSentence": "My favorite picture from the trip is a candid shot in the café.",
+        "chineseMeaning": "抓拍的；自然的"
+      }
+    ],
+    "derivatives": [
+      { "word": "candidly", "partOfSpeech": "adv." },
+      { "word": "candor", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["frank", "honest", "direct", "outspoken"],
+    "antonyms": ["evasive", "guarded", "deceptive", "indirect"],
+    "phrases": [
+      {
+        "text": "to be candid",
+        "englishMeaning": "Speaking honestly, even if the truth may be slightly uncomfortable.",
+        "exampleSentence": "To be candid, the search view still feels too crowded.",
+        "chineseMeaning": "坦白说"
+      }
+    ]
+  },
+  {
+    "word": "coherent",
+    "phoneticUS": "/koʊˈhɪrənt/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Logical, consistent, and easy to understand as a unified whole.",
+        "exampleSentence": "Every paragraph should contribute to a coherent argument.",
+        "chineseMeaning": "连贯的；有条理的"
+      }
+    ],
+    "derivatives": [
+      { "word": "coherence", "partOfSpeech": "n." },
+      { "word": "coherently", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["logical", "consistent", "clear", "articulate"],
+    "antonyms": ["incoherent", "disjointed", "confusing", "rambling"],
+    "phrases": [
+      {
+        "text": "coherent narrative",
+        "englishMeaning": "A story or explanation whose parts fit together smoothly.",
+        "exampleSentence": "The editor tightened the opening to build a coherent narrative.",
+        "chineseMeaning": "连贯的叙述"
+      }
+    ]
+  },
+  {
+    "word": "collaborate",
+    "phoneticUS": "/kəˈlæbəreɪt/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To work jointly with others on a shared activity, project, or goal.",
+        "exampleSentence": "Designers and engineers collaborate closely throughout the release.",
+        "chineseMeaning": "合作；协作"
+      }
+    ],
+    "derivatives": [
+      { "word": "collaboration", "partOfSpeech": "n." },
+      { "word": "collaborative", "partOfSpeech": "adj." },
+      { "word": "collaborator", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["cooperate", "partner", "team up", "work together"],
+    "antonyms": ["compete", "oppose", "isolate"],
+    "phrases": [
+      {
+        "text": "collaborate with",
+        "englishMeaning": "To work together with a specific person or group.",
+        "exampleSentence": "We plan to collaborate with local educators on word lists.",
+        "chineseMeaning": "与……合作"
+      }
+    ]
+  },
+  {
+    "word": "comprehend",
+    "phoneticUS": "/ˌkɑːmprɪˈhend/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To grasp the full meaning, nature, or importance of something.",
+        "exampleSentence": "Reading definitions in English helps you comprehend subtle shades of meaning.",
+        "chineseMeaning": "理解；领会"
+      }
+    ],
+    "derivatives": [
+      { "word": "comprehension", "partOfSpeech": "n." },
+      { "word": "comprehensive", "partOfSpeech": "adj." },
+      { "word": "comprehensible", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["understand", "grasp", "absorb", "apprehend"],
+    "antonyms": ["misunderstand", "confuse", "miss"],
+    "phrases": [
+      {
+        "text": "fully comprehend",
+        "englishMeaning": "To understand completely, including implications.",
+        "exampleSentence": "It took a moment to fully comprehend how fast the market had shifted.",
+        "chineseMeaning": "充分理解"
+      }
+    ]
+  },
+  {
+    "word": "concise",
+    "phoneticUS": "/kənˈsaɪs/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Giving a lot of information clearly and in a few words; brief yet comprehensive.",
+        "exampleSentence": "A good dictionary gives concise definitions without sacrificing accuracy.",
+        "chineseMeaning": "简明的；简洁的"
+      }
+    ],
+    "derivatives": [
+      { "word": "concisely", "partOfSpeech": "adv." },
+      { "word": "conciseness", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["brief", "succinct", "terse", "compact"],
+    "antonyms": ["verbose", "wordy", "lengthy", "rambling"],
+    "phrases": [
+      {
+        "text": "clear and concise",
+        "englishMeaning": "Easy to understand and free of unnecessary words.",
+        "exampleSentence": "Keep your release notes clear and concise.",
+        "chineseMeaning": "清晰简明"
+      }
+    ]
+  },
+  {
+    "word": "create",
+    "phoneticUS": "/kriˈeɪt/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To bring something new into existence.",
+        "exampleSentence": "They want to create a quiet, distraction-free dictionary for macOS.",
+        "chineseMeaning": "创造；创建"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To cause a particular feeling, situation, or reaction.",
+        "exampleSentence": "Small animations can create a strong sense of responsiveness.",
+        "chineseMeaning": "引起；产生"
+      }
+    ],
+    "derivatives": [
+      { "word": "creation", "partOfSpeech": "n." },
+      { "word": "creative", "partOfSpeech": "adj." },
+      { "word": "creatively", "partOfSpeech": "adv." },
+      { "word": "creativity", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["produce", "build", "design", "generate"],
+    "antonyms": ["destroy", "abandon", "dismantle"],
+    "phrases": [
+      {
+        "text": "create an impression",
+        "englishMeaning": "To influence how someone thinks or feels about something.",
+        "exampleSentence": "Clean typography immediately creates an impression of craft.",
+        "chineseMeaning": "留下印象"
+      },
+      {
+        "text": "create room for",
+        "englishMeaning": "To make physical or mental space for something new.",
+        "exampleSentence": "Removing clutter creates room for focused reading.",
+        "chineseMeaning": "为……腾出空间"
+      }
+    ]
+  },
+  {
+    "word": "creation",
+    "phoneticUS": "/kriˈeɪʃən/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "The act or process of bringing something into existence.",
+        "exampleSentence": "The creation of the glossary took several months of careful editing.",
+        "chineseMeaning": "创造；创建过程"
+      },
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "Something that has been made or invented, especially with imagination.",
+        "exampleSentence": "This miniature clock is her finest creation yet.",
+        "chineseMeaning": "作品；创作物"
+      }
+    ],
+    "derivatives": [
+      { "word": "create", "partOfSpeech": "v." },
+      { "word": "creative", "partOfSpeech": "adj." },
+      { "word": "creator", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["invention", "production", "work", "design"],
+    "antonyms": ["destruction", "demolition"],
+    "phrases": [
+      {
+        "text": "value creation",
+        "englishMeaning": "The process of producing something useful or worthwhile for others.",
+        "exampleSentence": "The best products focus relentlessly on value creation.",
+        "chineseMeaning": "价值创造"
+      }
+    ]
+  },
+  {
+    "word": "creative",
+    "phoneticUS": "/kriˈeɪtɪv/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Using imagination or original ideas to produce something new.",
+        "exampleSentence": "She found a creative way to memorize tricky idioms.",
+        "chineseMeaning": "有创造力的；创新的"
+      }
+    ],
+    "derivatives": [
+      { "word": "create", "partOfSpeech": "v." },
+      { "word": "creation", "partOfSpeech": "n." },
+      { "word": "creatively", "partOfSpeech": "adv." },
+      { "word": "creativity", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["imaginative", "inventive", "original", "innovative"],
+    "antonyms": ["conventional", "unimaginative", "derivative"],
+    "phrases": [
+      {
+        "text": "creative thinking",
+        "englishMeaning": "Looking at problems from fresh angles to discover original solutions.",
+        "exampleSentence": "Constraints often spark more creative thinking than unlimited budgets.",
+        "chineseMeaning": "创造性思维"
+      }
+    ]
+  },
+  {
+    "word": "creatively",
+    "phoneticUS": "/kriˈeɪtɪvli/",
+    "senses": [
+      {
+        "partOfSpeech": "adverb",
+        "englishDefinition": "In a way that involves imagination and original ideas.",
+        "exampleSentence": "They solved the layout issue creatively without adding extra buttons.",
+        "chineseMeaning": "创造性地；富有创意地"
+      }
+    ],
+    "derivatives": [
+      { "word": "create", "partOfSpeech": "v." },
+      { "word": "creative", "partOfSpeech": "adj." },
+      { "word": "creativity", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["imaginatively", "inventively", "originally"],
+    "antonyms": ["conventionally", "mechanically"],
+    "phrases": [
+      {
+        "text": "think creatively",
+        "englishMeaning": "To approach challenges with openness and originality.",
+        "exampleSentence": "Tight deadlines forced the whole team to think creatively.",
+        "chineseMeaning": "创造性地思考"
+      }
+    ]
+  },
+  {
+    "word": "curiosity",
+    "phoneticUS": "/ˌkjʊriˈɑːsəti/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "A strong desire to know, learn, or understand something.",
+        "exampleSentence": "Curiosity is the single best driver of lifelong language learning.",
+        "chineseMeaning": "好奇心；求知欲"
+      }
+    ],
+    "derivatives": [
+      { "word": "curious", "partOfSpeech": "adj." },
+      { "word": "curiously", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["inquisitiveness", "interest", "wonder"],
+    "antonyms": ["indifference", "apathy"],
+    "phrases": [
+      {
+        "text": "out of curiosity",
+        "englishMeaning": "Simply because one wants to know or find out.",
+        "exampleSentence": "I looked up the etymology of the word out of curiosity.",
+        "chineseMeaning": "出于好奇"
+      },
+      {
+        "text": "spark someone's curiosity",
+        "englishMeaning": "To awaken someone's desire to learn more.",
+        "exampleSentence": "One vivid example can spark a student's curiosity.",
+        "chineseMeaning": "激发某人的好奇心"
+      }
+    ]
+  },
+  {
+    "word": "curious",
+    "phoneticUS": "/ˈkjʊriəs/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Eager to know or learn something new.",
+        "exampleSentence": "Stay curious about how native speakers use everyday phrases.",
+        "chineseMeaning": "好奇的；有求知欲的"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Strange, unusual, or mildly surprising.",
+        "exampleSentence": "It was a curious coincidence that we picked the same book.",
+        "chineseMeaning": "奇特的；古怪的"
+      }
+    ],
+    "derivatives": [
+      { "word": "curiosity", "partOfSpeech": "n." },
+      { "word": "curiously", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["inquisitive", "interested", "eager", "unusual"],
+    "antonyms": ["indifferent", "apathetic", "ordinary"],
+    "phrases": [
+      {
+        "text": "curious about",
+        "englishMeaning": "Wanting to learn more regarding a topic.",
+        "exampleSentence": "She was curious about how the pronunciation changed over time.",
+        "chineseMeaning": "对……感到好奇"
+      }
+    ]
+  },
+  {
+    "word": "decide",
+    "phoneticUS": "/dɪˈsaɪd/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To make a choice after considering different options.",
+        "exampleSentence": "We need to decide whether to support tags in a later release.",
+        "chineseMeaning": "决定；下决心"
+      }
+    ],
+    "derivatives": [
+      { "word": "decision", "partOfSpeech": "n." },
+      { "word": "decisive", "partOfSpeech": "adj." },
+      { "word": "decisively", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["choose", "determine", "resolve", "settle"],
+    "antonyms": ["hesitate", "waver", "defer"],
+    "phrases": [
+      {
+        "text": "decide on",
+        "englishMeaning": "To select one option from several possibilities.",
+        "exampleSentence": "After testing both layouts, they decided on the split view.",
+        "chineseMeaning": "选定；决定采用"
+      }
+    ]
+  },
+  {
+    "word": "decision",
+    "phoneticUS": "/dɪˈsɪʒən/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "A conclusion or resolution reached after careful consideration.",
+        "exampleSentence": "Keeping v1 focused was the right decision for the launch.",
+        "chineseMeaning": "决定；抉择"
+      }
+    ],
+    "derivatives": [
+      { "word": "decide", "partOfSpeech": "v." },
+      { "word": "decisive", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["choice", "verdict", "resolution", "determination"],
+    "antonyms": ["indecision", "hesitation", "uncertainty"],
+    "phrases": [
+      {
+        "text": "make a decision",
+        "englishMeaning": "To commit to a course of action.",
+        "exampleSentence": "Let's review the trade-offs before we make a decision.",
+        "chineseMeaning": "做出决定"
+      }
+    ]
+  },
+  {
+    "word": "decisive",
+    "phoneticUS": "/dɪˈsaɪsɪv/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Settling an issue clearly and producing a definite result.",
+        "exampleSentence": "A single user test provided the decisive clue.",
+        "chineseMeaning": "决定性的；关键的"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Having the ability to make decisions quickly and confidently.",
+        "exampleSentence": "Good leaders stay calm and decisive under pressure.",
+        "chineseMeaning": "果断的"
+      }
+    ],
+    "derivatives": [
+      { "word": "decide", "partOfSpeech": "v." },
+      { "word": "decision", "partOfSpeech": "n." },
+      { "word": "decisively", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["conclusive", "crucial", "resolute", "determined"],
+    "antonyms": ["indecisive", "hesitant", "inconclusive"],
+    "phrases": [
+      {
+        "text": "decisive factor",
+        "englishMeaning": "The most important reason behind a final outcome.",
+        "exampleSentence": "Speed was the decisive factor in choosing a local dictionary.",
+        "chineseMeaning": "决定性因素"
+      }
+    ]
+  },
+  {
+    "word": "definitely",
+    "phoneticUS": "/ˈdefɪnətli/",
+    "senses": [
+      {
+        "partOfSpeech": "adverb",
+        "englishDefinition": "Without doubt; certainly.",
+        "exampleSentence": "You should definitely try reading the English definition first.",
+        "chineseMeaning": "肯定；一定；无疑"
+      }
+    ],
+    "derivatives": [
+      { "word": "definite", "partOfSpeech": "adj." },
+      { "word": "define", "partOfSpeech": "v." },
+      { "word": "definition", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["certainly", "undoubtedly", "surely", "absolutely"],
+    "antonyms": ["doubtfully", "possibly", "uncertainly"],
+    "phrases": [
+      {
+        "text": "definitely worth it",
+        "englishMeaning": "Certainly deserving the time, effort, or cost involved.",
+        "exampleSentence": "Adding keyboard shortcuts was definitely worth it.",
+        "chineseMeaning": "绝对值得"
+      }
+    ]
+  },
+  {
+    "word": "ephemeral",
+    "phoneticUS": "/ɪˈfemərəl/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Lasting for a very short period of time.",
+        "exampleSentence": "Cherry blossoms are prized precisely because their beauty is ephemeral.",
+        "chineseMeaning": "短暂的；转瞬即逝的"
+      }
+    ],
+    "derivatives": [
+      { "word": "ephemerally", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["fleeting", "transient", "brief", "short-lived"],
+    "antonyms": ["permanent", "enduring", "lasting", "eternal"],
+    "phrases": [
+      {
+        "text": "ephemeral trend",
+        "englishMeaning": "A fashion or style that quickly gains and loses popularity.",
+        "exampleSentence": "Classic typography outlives every ephemeral trend.",
+        "chineseMeaning": "昙花一现的潮流"
+      }
+    ]
+  },
+  {
+    "word": "focus",
+    "phoneticUS": "/ˈfoʊkəs/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "The center of interest, attention, or activity.",
+        "exampleSentence": "The focus of Lexa v1 is fast, distraction-free word lookup.",
+        "chineseMeaning": "焦点；重点"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To direct one's attention or effort toward a particular task or subject.",
+        "exampleSentence": "Hiding translations helps learners focus on English context.",
+        "chineseMeaning": "集中注意力；专注"
+      }
+    ],
+    "derivatives": [
+      { "word": "focused", "partOfSpeech": "adj." },
+      { "word": "refocus", "partOfSpeech": "v." }
+    ],
+    "synonyms": ["concentrate", "center", "attention", "priority"],
+    "antonyms": ["distract", "scatter", "neglect"],
+    "phrases": [
+      {
+        "text": "stay focused",
+        "englishMeaning": "To continue paying close attention without getting distracted.",
+        "exampleSentence": "Close extra tabs to stay focused while reading.",
+        "chineseMeaning": "保持专注"
+      },
+      {
+        "text": "bring into focus",
+        "englishMeaning": "To make something clearer or easier to understand.",
+        "exampleSentence": "Real-world examples bring an abstract word into focus.",
+        "chineseMeaning": "使……清晰起来"
+      }
+    ]
+  },
+  {
+    "word": "generate",
+    "phoneticUS": "/ˈdʒenəreɪt/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To produce, cause, or bring about something.",
+        "exampleSentence": "A single root word can generate dozens of useful expressions.",
+        "chineseMeaning": "产生；生成"
+      }
+    ],
+    "derivatives": [
+      { "word": "generation", "partOfSpeech": "n." },
+      { "word": "generative", "partOfSpeech": "adj." },
+      { "word": "generator", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["produce", "create", "yield", "trigger"],
+    "antonyms": ["destroy", "suppress", "halt"],
+    "phrases": [
+      {
+        "text": "generate momentum",
+        "englishMeaning": "To build energy and progress that keeps a project moving forward.",
+        "exampleSentence": "Shipping small updates weekly helps generate momentum.",
+        "chineseMeaning": "积聚动力"
+      }
+    ]
+  },
+  {
+    "word": "habit",
+    "phoneticUS": "/ˈhæbɪt/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "A settled or regular tendency or practice, especially one that is hard to give up.",
+        "exampleSentence": "Looking up unfamiliar words right away is a great reading habit.",
+        "chineseMeaning": "习惯；习性"
+      }
+    ],
+    "derivatives": [
+      { "word": "habitual", "partOfSpeech": "adj." },
+      { "word": "habitually", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["routine", "practice", "custom", "tendency"],
+    "antonyms": ["exception", "improvisation"],
+    "phrases": [
+      {
+        "text": "build a habit",
+        "englishMeaning": "To develop a consistent daily or regular routine.",
+        "exampleSentence": "Reviewing five saved words every morning helps you build a habit.",
+        "chineseMeaning": "养成习惯"
+      },
+      {
+        "text": "break a habit",
+        "englishMeaning": "To stop doing something that has become automatic.",
+        "exampleSentence": "Hiding Chinese glosses helps break the habit of translating word by word.",
+        "chineseMeaning": "改掉习惯"
+      }
+    ]
+  },
+  {
+    "word": "inevitable",
+    "phoneticUS": "/ɪnˈevɪtəbəl/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Certain to happen; impossible to avoid or prevent.",
+        "exampleSentence": "Making mistakes is an inevitable part of speaking a new language.",
+        "chineseMeaning": "不可避免的；必然的"
+      }
+    ],
+    "derivatives": [
+      { "word": "inevitably", "partOfSpeech": "adv." },
+      { "word": "inevitability", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["unavoidable", "certain", "inescapable", "assured"],
+    "antonyms": ["avoidable", "preventable", "unlikely", "uncertain"],
+    "phrases": [
+      {
+        "text": "accept the inevitable",
+        "englishMeaning": "To come to terms with something that cannot be changed.",
+        "exampleSentence": "Once the deadline slipped, they had to accept the inevitable.",
+        "chineseMeaning": "接受不可避免的现实"
+      }
+    ]
+  },
+  {
+    "word": "learn",
+    "phoneticUS": "/lɜːrn/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To gain knowledge or skill through study, experience, or being taught.",
+        "exampleSentence": "You learn vocabulary faster when you encounter words in context.",
+        "chineseMeaning": "学习；学会"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To become aware of information or a fact.",
+        "exampleSentence": "I was thrilled to learn that the app runs entirely offline.",
+        "chineseMeaning": "得知；获悉"
+      }
+    ],
+    "derivatives": [
+      { "word": "learner", "partOfSpeech": "n." },
+      { "word": "learning", "partOfSpeech": "n." },
+      { "word": "learned", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["study", "master", "acquire", "discover"],
+    "antonyms": ["forget", "unlearn", "ignore"],
+    "phrases": [
+      {
+        "text": "learn by heart",
+        "englishMeaning": "To memorize something completely so you can recall it without notes.",
+        "exampleSentence": "Actors learn their lines by heart before rehearsal.",
+        "chineseMeaning": "熟记；背下来"
+      },
+      {
+        "text": "learn the ropes",
+        "englishMeaning": "To learn the basic skills and procedures of a job or activity.",
+        "exampleSentence": "It usually takes a week or two to learn the ropes on a new team.",
+        "chineseMeaning": "掌握门道；熟悉业务"
+      }
+    ]
+  },
+  {
+    "word": "nuance",
+    "phoneticUS": "/ˈnuːɑːns/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "A subtle difference in meaning, expression, tone, or color.",
+        "exampleSentence": "English definitions capture nuance that single-word translations miss.",
+        "chineseMeaning": "细微差别；微妙之处"
+      }
+    ],
+    "derivatives": [
+      { "word": "nuanced", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["subtlety", "shade", "distinction", "refinement"],
+    "antonyms": ["obviousness", "bluntness", "simplicity"],
+    "phrases": [
+      {
+        "text": "nuance of meaning",
+        "englishMeaning": "A slight, delicate difference between two related meanings.",
+        "exampleSentence": "Good examples make every nuance of meaning immediately visible.",
+        "chineseMeaning": "语义上的细微差别"
+      }
+    ]
+  },
+  {
+    "word": "observe",
+    "phoneticUS": "/əbˈzɜːrv/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To notice or watch carefully, especially to learn something.",
+        "exampleSentence": "Observe how the preposition changes the meaning of the verb.",
+        "chineseMeaning": "观察；注意到"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To follow or respect a rule, custom, or tradition.",
+        "exampleSentence": "The team tries to observe quiet hours every afternoon.",
+        "chineseMeaning": "遵守；遵循"
+      }
+    ],
+    "derivatives": [
+      { "word": "observation", "partOfSpeech": "n." },
+      { "word": "observant", "partOfSpeech": "adj." },
+      { "word": "observer", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["notice", "watch", "monitor", "follow"],
+    "antonyms": ["ignore", "overlook", "disregard", "violate"],
+    "phrases": [
+      {
+        "text": "closely observe",
+        "englishMeaning": "To watch carefully with sustained attention.",
+        "exampleSentence": "Researchers closely observed how readers toggled translations.",
+        "chineseMeaning": "密切观察"
+      }
+    ]
+  },
+  {
+    "word": "persist",
+    "phoneticUS": "/pərˈsɪst/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To continue firmly in an opinion or course of action despite difficulty or opposition.",
+        "exampleSentence": "She chose to persist with English-only reading until it felt natural.",
+        "chineseMeaning": "坚持；执着"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To continue to exist or occur for a prolonged time.",
+        "exampleSentence": "The cached preferences persist across app restarts.",
+        "chineseMeaning": "持续存在；保留"
+      }
+    ],
+    "derivatives": [
+      { "word": "persistent", "partOfSpeech": "adj." },
+      { "word": "persistence", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["persevere", "continue", "endure", "remain"],
+    "antonyms": ["quit", "abandon", "cease", "vanish"],
+    "phrases": [
+      {
+        "text": "persist in",
+        "englishMeaning": "To keep doing something despite obstacles or criticism.",
+        "exampleSentence": "If you persist in practicing aloud, your pronunciation will sharpen.",
+        "chineseMeaning": "坚持做……"
+      }
+    ]
+  },
+  {
+    "word": "pragmatic",
+    "phoneticUS": "/præɡˈmætɪk/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Dealing with things sensibly and realistically, guided by practical results rather than theory.",
+        "exampleSentence": "We took a pragmatic approach and shipped a flat favorites list first.",
+        "chineseMeaning": "务实的；注重实效的"
+      }
+    ],
+    "derivatives": [
+      { "word": "pragmatically", "partOfSpeech": "adv." },
+      { "word": "pragmatism", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["practical", "realistic", "sensible", "matter-of-fact"],
+    "antonyms": ["idealistic", "impractical", "theoretical"],
+    "phrases": [
+      {
+        "text": "pragmatic solution",
+        "englishMeaning": "A realistic fix that works well right now without unnecessary complexity.",
+        "exampleSentence": "A bundled local index was a pragmatic solution for offline speed.",
+        "chineseMeaning": "务实的解决方案"
+      }
+    ]
+  },
+  {
+    "word": "receive",
+    "phoneticUS": "/rɪˈsiːv/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To be given, presented with, or paid something.",
+        "exampleSentence": "You will receive instant suggestions as soon as you start typing.",
+        "chineseMeaning": "收到；获得"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To greet or react to someone or something in a specified way.",
+        "exampleSentence": "The new layout was warmly received by early testers.",
+        "chineseMeaning": "接待；对……作出反应"
+      }
+    ],
+    "derivatives": [
+      { "word": "receipt", "partOfSpeech": "n." },
+      { "word": "receiver", "partOfSpeech": "n." },
+      { "word": "reception", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["get", "obtain", "accept", "welcome"],
+    "antonyms": ["send", "give", "reject", "refuse"],
+    "phrases": [
+      {
+        "text": "well received",
+        "englishMeaning": "Greeted with approval or enthusiasm.",
+        "exampleSentence": "The option to hide Chinese meanings was especially well received.",
+        "chineseMeaning": "大受欢迎；获得好评"
+      }
+    ]
+  },
+  {
+    "word": "reflect",
+    "phoneticUS": "/rɪˈflekt/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To think deeply and carefully about something.",
+        "exampleSentence": "Take a quiet minute to reflect on the words you saved today.",
+        "chineseMeaning": "反思；深思"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To show an image of, or to serve as evidence of, something.",
+        "exampleSentence": "The interface should reflect the calm focus of a paper dictionary.",
+        "chineseMeaning": "反映；体现；反射"
+      }
+    ],
+    "derivatives": [
+      { "word": "reflection", "partOfSpeech": "n." },
+      { "word": "reflective", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["ponder", "contemplate", "mirror", "demonstrate"],
+    "antonyms": ["ignore", "absorb", "obscure"],
+    "phrases": [
+      {
+        "text": "reflect on",
+        "englishMeaning": "To think thoughtfully about a past event or idea.",
+        "exampleSentence": "Journaling helps you reflect on what you actually learned.",
+        "chineseMeaning": "反思；回顾"
+      }
+    ]
+  },
+  {
+    "word": "resilience",
+    "phoneticUS": "/rɪˈzɪliəns/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "The capacity to recover quickly from difficulties, setbacks, or change.",
+        "exampleSentence": "Long-term projects reward patience and resilience.",
+        "chineseMeaning": "韧性；恢复力"
+      }
+    ],
+    "derivatives": [
+      { "word": "resilient", "partOfSpeech": "adj." },
+      { "word": "resiliently", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["toughness", "adaptability", "grit", "flexibility"],
+    "antonyms": ["fragility", "weakness", "brittleness"],
+    "phrases": [
+      {
+        "text": "build resilience",
+        "englishMeaning": "To strengthen one's ability to handle stress and setbacks.",
+        "exampleSentence": "Small daily challenges help build resilience over time.",
+        "chineseMeaning": "培养韧性"
+      }
+    ]
+  },
+  {
+    "word": "resilient",
+    "phoneticUS": "/rɪˈzɪliənt/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Able to withstand or recover quickly from difficult conditions.",
+        "exampleSentence": "Resilient learners treat unfamiliar words as clues, not roadblocks.",
+        "chineseMeaning": "有韧性的；能迅速恢复的"
+      }
+    ],
+    "derivatives": [
+      { "word": "resilience", "partOfSpeech": "n." },
+      { "word": "resiliently", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["adaptable", "tough", "hardy", "flexible"],
+    "antonyms": ["fragile", "vulnerable", "rigid"],
+    "phrases": [
+      {
+        "text": "remarkably resilient",
+        "englishMeaning": "Surprisingly strong and quick to bounce back.",
+        "exampleSentence": "The small community proved remarkably resilient through the transition.",
+        "chineseMeaning": "极其坚韧"
+      }
+    ]
+  },
+  {
+    "word": "run",
+    "phoneticUS": "/rʌn/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To move at a speed faster than walking, never having both feet on the ground at once.",
+        "exampleSentence": "She likes to run along the river before breakfast.",
+        "chineseMeaning": "跑；奔跑"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To operate, execute, or manage a machine, program, or business.",
+        "exampleSentence": "The dictionary can run completely offline on your Mac.",
+        "chineseMeaning": "运行；经营；管理"
+      },
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "An act or spell of running, or a continuous period of operation or success.",
+        "exampleSentence": "We went for a quick morning run to clear our heads.",
+        "chineseMeaning": "跑步；一段连续的时间"
+      }
+    ],
+    "derivatives": [
+      { "word": "runner", "partOfSpeech": "n." },
+      { "word": "running", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["sprint", "jog", "operate", "manage"],
+    "antonyms": ["walk", "halt", "stop"],
+    "phrases": [
+      {
+        "text": "in the long run",
+        "englishMeaning": "Over a long period of time; eventually.",
+        "exampleSentence": "Thinking in English pays off enormously in the long run.",
+        "chineseMeaning": "从长远来看"
+      },
+      {
+        "text": "run out of",
+        "englishMeaning": "To use up a supply until nothing remains.",
+        "exampleSentence": "Don't worry—we won't run out of storage for saved words.",
+        "chineseMeaning": "用完；耗尽"
+      }
+    ]
+  },
+  {
+    "word": "serendipity",
+    "phoneticUS": "/ˌserənˈdɪpəti/",
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "englishDefinition": "The occurrence of finding valuable or agreeable things by chance.",
+        "exampleSentence": "Clicking through synonyms invites serendipity into your vocabulary study.",
+        "chineseMeaning": "意外惊喜；机缘巧合"
+      }
+    ],
+    "derivatives": [
+      { "word": "serendipitous", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["chance", "fortune", "luck", "happy accident"],
+    "antonyms": ["misfortune", "design", "calculation"],
+    "phrases": [
+      {
+        "text": "pure serendipity",
+        "englishMeaning": "A fortunate discovery that happened completely by accident.",
+        "exampleSentence": "Meeting my co-founder at that workshop was pure serendipity.",
+        "chineseMeaning": "纯粹的意外之喜"
+      }
+    ]
+  },
+  {
+    "word": "subtle",
+    "phoneticUS": "/ˈsʌtəl/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "So delicate or precise as to be difficult to analyze or describe.",
+        "exampleSentence": "There is a subtle difference between hearing and listening.",
+        "chineseMeaning": "微妙的；细微的"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Understated and clever rather than obvious or loud.",
+        "exampleSentence": "The subtle shadow separates the card cleanly from the background.",
+        "chineseMeaning": "含蓄的；不张扬的"
+      }
+    ],
+    "derivatives": [
+      { "word": "subtly", "partOfSpeech": "adv." },
+      { "word": "subtlety", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["delicate", "nuanced", "understated", "slight"],
+    "antonyms": ["obvious", "blatant", "harsh", "crude"],
+    "phrases": [
+      {
+        "text": "subtle hint",
+        "englishMeaning": "An indirect clue that requires attention to notice.",
+        "exampleSentence": "The pale icon gives a subtle hint that the Chinese meaning is hidden.",
+        "chineseMeaning": "含蓄的提示"
+      }
+    ]
+  },
+  {
+    "word": "sustain",
+    "phoneticUS": "/səˈsteɪn/",
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To keep something going continuously over time.",
+        "exampleSentence": "Short, enjoyable study sessions are much easier to sustain.",
+        "chineseMeaning": "维持；保持"
+      },
+      {
+        "partOfSpeech": "verb",
+        "englishDefinition": "To support, strengthen, or bear the weight of something.",
+        "exampleSentence": "A clear purpose can sustain you through tedious stretches.",
+        "chineseMeaning": "支撑；维持生命"
+      }
+    ],
+    "derivatives": [
+      { "word": "sustainable", "partOfSpeech": "adj." },
+      { "word": "sustainability", "partOfSpeech": "n." },
+      { "word": "sustained", "partOfSpeech": "adj." }
+    ],
+    "synonyms": ["maintain", "support", "preserve", "uphold"],
+    "antonyms": ["abandon", "stop", "weaken", "undermine"],
+    "phrases": [
+      {
+        "text": "sustain momentum",
+        "englishMeaning": "To keep steady progress going after an initial success.",
+        "exampleSentence": "Weekly demos helped the team sustain momentum.",
+        "chineseMeaning": "保持势头"
+      }
+    ]
+  },
+  {
+    "word": "ubiquitous",
+    "phoneticUS": "/juːˈbɪkwɪtəs/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Present, appearing, or found everywhere at the same time.",
+        "exampleSentence": "Smartphones have become ubiquitous in modern daily life.",
+        "chineseMeaning": "无处不在的；随处可见的"
+      }
+    ],
+    "derivatives": [
+      { "word": "ubiquity", "partOfSpeech": "n." },
+      { "word": "ubiquitously", "partOfSpeech": "adv." }
+    ],
+    "synonyms": ["everywhere", "pervasive", "universal", "omnipresent"],
+    "antonyms": ["rare", "scarce", "uncommon"],
+    "phrases": [
+      {
+        "text": "seemingly ubiquitous",
+        "englishMeaning": "Appearing to be present almost everywhere.",
+        "exampleSentence": "Gesture shortcuts are seemingly ubiquitous on macOS trackpads.",
+        "chineseMeaning": "看似无处不在的"
+      }
+    ]
+  },
+  {
+    "word": "vivid",
+    "phoneticUS": "/ˈvɪvɪd/",
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Producing powerful feelings or strong, clear images in the mind.",
+        "exampleSentence": "A vivid example sentence makes a new word much easier to remember.",
+        "chineseMeaning": "生动的；鲜活的"
+      },
+      {
+        "partOfSpeech": "adjective",
+        "englishDefinition": "Intensely deep or bright in color.",
+        "exampleSentence": "The sunset painted the clouds in vivid shades of amber.",
+        "chineseMeaning": "鲜艳的；明亮的"
+      }
+    ],
+    "derivatives": [
+      { "word": "vividly", "partOfSpeech": "adv." },
+      { "word": "vividness", "partOfSpeech": "n." }
+    ],
+    "synonyms": ["graphic", "lifelike", "bright", "expressive"],
+    "antonyms": ["dull", "faint", "vague", "drab"],
+    "phrases": [
+      {
+        "text": "vivid memory",
+        "englishMeaning": "A memory that remains remarkably clear and detailed.",
+        "exampleSentence": "I still have a vivid memory of my first day in San Francisco.",
+        "chineseMeaning": "清晰的记忆"
+      }
+    ]
+  }
+]
